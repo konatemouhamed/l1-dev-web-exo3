@@ -1,0 +1,39 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body { font-family: system-ui, -apple-system, sans-serif; background: #f3f4f6; color: #1f2937; line-height: 1.6; padding: 1rem; }
+header, main, footer { max-width: 800px; margin: 0 auto 1.25rem; }
+header, section { background: #ffffff; padding: 1.5rem; border-radius: 14px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); }
+header { border-top: 4px solid #2563eb; }
+.titre-profil { color: #4b5563; margin: 0.25rem 0 1rem; }
+
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+nav a { text-decoration: none; padding: 0.4rem 0.85rem; border-radius: 999px; font-weight: 600; font-size: 0.9rem; }
+.nav-jaune { background: #fef9c3; color: #854d0e; }
+.nav-rouge { background: #fee2e2; color: #991b1b; }
+.nav-bleu { background: #dbeafe; color: #1e40af; }
+.nav-vert { background: #d1fae5; color: #065f46; }
+
+main { display: flex; flex-direction: column; gap: 1.25rem; }
+section h2 { margin-bottom: 1rem; font-size: 1.3rem; }
+
+.apropos-bloc { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.apropos-bloc img { width: 170px; height: 170px; object-fit: cover; border-radius: 14px; border: 3px solid #eab308; }
+
+.para-jaune, .para-rouge, .para-bleu, .para-vert, #competences li, article { background: #ffffff; border: 1px solid #e5e7eb; border-left-width: 4px; border-radius: 10px; padding: 1rem; margin-bottom: 0.75rem; }
+.para-jaune, .item-jaune { border-left-color: #eab308; }
+.para-rouge, .item-rouge { border-left-color: #ef4444; }
+
+.para-bleu, .item-bleu { border-left-color: #2563eb; }
+.para-vert, .item-vert { border-left-color: #10b981; }
+
+#competences ul { list-style: none; }
+
+.contact-liens { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem; }
+.contact-liens a { text-decoration: none; color: #065f46; border: 1.5px solid #10b981; padding: 0.5rem 1rem; border-radius: 8px; font-weight: 600; }
+.contact-liens a:hover { background: #10b981; color: #ffffff; }
+
+footer { text-align: center; color: #6b7280; font-size: 0.9rem; }
+
+@media (min-width: 640px) { body { padding: 2rem; } .apropos-bloc { flex-direction: row; } }
+
